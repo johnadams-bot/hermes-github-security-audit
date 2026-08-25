@@ -1,4 +1,4 @@
-# 🛡️ Hermes GitHub Security Audit Skill
+# 🛡️ [Project Name]
 
 > 🌐 **Languages**: 中文 | **[English](README_EN.md)**
 
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Agent-Support-orange" alt="Multi-Agent">
 </p>
 
-> 🔒 **One-click GitHub repository audit**: File structure standards, CI/CD configuration, security scanning, and Release management - all automated.
+> 🔒 **[One-line project description in English]**
 
 Supports multi-agent usage: Hermes Agent · Claude Code · Cursor · OpenCode · Codex CLI
 
@@ -29,12 +29,12 @@ Supports multi-agent usage: Hermes Agent · Claude Code · Cursor · OpenCode ·
 
 ## 🚀 Quick Start
 
-### Install Skill
+### Installation
 
 ```bash
 # Clone repository
-git clone https://github.com/johnadams-bot/hermes-github-security-audit.git
-cd hermes-github-security-audit
+git clone https://github.com/[owner]/[repo].git
+cd [repo]
 
 # Create symlink (choose your agent)
 ln -s $(pwd) ~/.hermes/skills/github/github-security-audit      # Hermes Agent
@@ -76,23 +76,23 @@ claude
 ## 📁 File Structure
 
 ```
-hermes-github-security-audit/
-├── 📄 SKILL.md                    # Main documentation (544 lines)
-├── 📖 README.md                   # Project description (Chinese)
-├── 📖 README_EN.md                # Project description (English)
-├── 📝 CHANGELOG.md                # Version history
-├── ⚖️ LICENSE                     # MIT License
-├── 🔒 SECURITY.md                 # Security policy
-├── 🚫 .gitignore                  # Git ignore rules
+[repo]/
+├── SKILL.md                    # Main documentation
+├── README.md                   # Project description (Chinese)
+├── README_EN.md                # Project description (English)
+├── CHANGELOG.md                # Version history
+├── LICENSE                     # MIT License
+├── SECURITY.md                 # Security policy
+├── .gitignore                  # Git ignore rules
 │
-├── 📚 references/                 # Reference documents (4 files)
+├── references/                 # Reference documents
 │   ├── SECURITY-template.md
 │   ├── audit-checklist.md
 │   ├── readme-language-toggle.md
 │   └── readme-js-template.md
 │
-└── 📋 templates/                  # Template files (8 files)
-    ├── security-workflow.yml      # CI/CD security scan
+└── templates/                  # Template files
+    ├── security-workflow.yml   # CI/CD security scan
     ├── gitignore-standard.txt
     ├── LICENSE
     ├── CHANGELOG.md
@@ -119,10 +119,10 @@ hermes-github-security-audit/
 ## 🔒 Security Audit Scope
 
 ### Secret Scanning
-- ✅ Hardcoded API Keys (`apiKey: "sk-xxx"`)
-- ✅ Plain text passwords (`password: "xxx"`)
+- ✅ Hardcoded API Keys
+- ✅ Plain text passwords
 - ✅ Bearer Tokens
-- ✅ Private key files (*.pem, *.key)
+- ✅ Private key files
 - ✅ Sensitive info in commit history
 
 ### .gitignore Check
@@ -158,7 +158,7 @@ hermes-github-security-audit/
 
 | Version | Date | Description |
 |---------|------|-------------|
-| [v1.0.0](https://github.com/johnadams-bot/hermes-github-security-audit/releases/tag/v1.0.0) | 2026-08-25 | Initial release with full audit features |
+| [v1.0.0](https://github.com/[owner]/[repo]/releases/tag/v1.0.0) | 2026-08-25 | Initial release |
 
 ---
 
@@ -170,7 +170,7 @@ MIT License - See [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-**Made with ❤️ by Agnes AI**
+**Made with ❤️ by [Author]**
 
 ⭐ Star this repo if you find it helpful!
 
