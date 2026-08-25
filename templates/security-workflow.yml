@@ -1,0 +1,36 @@
+name: Security
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    - cron: '0 3 * * 1'  # 每周一 3AM
+
+jobs:
+  security-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Run dependency audit
+        run: |
+          if [ -f "package.json" ]; then
+            npm ci
+            npm audit --production
+          fi
+          if [ -f "requirements.txt" ]; then
+            pip install pip-audit
+            pip-audit
+          fi
+      
+      - name: Scan for secrets
+        uses: trufflesecurity/trufflehog@main
+        with:
+          extra_args: --only-verified
+          
+      - name: Check for hardcoded credentials
+        run: |
+          echo "Scanning for hardcoded secrets..."
+          grep -rn "apiKey.*:.*\"sk-\|password.*:.*\"" --include="*.js" --include="*.py" --include="*.json" --include="*.ts" . || echo "No hardcoded secrets found"

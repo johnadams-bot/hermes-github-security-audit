@@ -1,0 +1,62 @@
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data
+data.json
+*.db
+*.sqlite
+*.lock
+
+# Secrets
+*.pem
+*.key
+*.crt
+*.cer
+
+# Test coverage
+coverage/
+.nyc_output/
+*.lcov
+
+# Local configuration
+local.json
+config.local.js
+*.local
