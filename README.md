@@ -1,4 +1,4 @@
-# 🛡️ [Project Name]
+# 🛡️ Hermes GitHub Security Audit Skill
 
 > 🌐 **Languages**: [English](README_EN.md) | 中文
 
@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Agent-Support-orange" alt="Multi-Agent">
 </p>
 
-> 🔒 **[One-line project description in Chinese]**
+> 🔒 **一键审计 GitHub 仓库**：文件结构规范、CI/CD 配置、安全扫描、Release 管理，全部自动化。
 
 支持多 Agent 使用：Hermes Agent · Claude Code · Cursor · OpenCode · Codex CLI
 
@@ -19,22 +19,22 @@
 
 | 功能 | 说明 | 状态 |
 |------|------|------|
-| 📁 **功能1** | 说明 | ✅ |
-| 🔧 **功能2** | 说明 | ✅ |
-| 🔍 **功能3** | 说明 | ✅ |
-| 🌍 **功能4** | 说明 | ✅ |
-| 📦 **功能5** | 说明 | ✅ |
+| 📁 **仓库结构规范** | 自动检查并创建必需文件 | ✅ |
+| 🔧 **CI/CD 配置** | 安全扫描 + 测试 + Lint 工作流 | ✅ |
+| 🔍 **安全审计** | 敏感信息扫描、XSS 检测 | ✅ |
+| 🌍 **README 国际化** | 中英文切换链接 | ✅ |
+| 📦 **Release 管理** | 语义化版本、自动创建 Release | ✅ |
 
 ---
 
 ## 🚀 快速开始
 
-### 安装
+### 安装 Skill
 
 ```bash
 # 克隆仓库
-git clone https://github.com/[owner]/[repo].git
-cd [repo]
+git clone https://github.com/johnadams-bot/hermes-github-security-audit.git
+cd hermes-github-security-audit
 
 # 创建 symlink（选择你的 Agent）
 ln -s $(pwd) ~/.hermes/skills/github/github-security-audit      # Hermes Agent
@@ -44,7 +44,7 @@ ln -s $(pwd) ~/.config/opencode/skills/github-security-audit     # OpenCode
 ln -s $(pwd) ~/.codex/skills/github-security-audit               # Codex CLI
 ```
 
-### 使用
+### 使用 Skill
 
 ```bash
 # Hermes Agent
@@ -76,8 +76,8 @@ claude
 ## 📁 文件结构
 
 ```
-[repo]/
-├── SKILL.md                    # 主文档
+hermes-github-security-audit/
+├── SKILL.md                    # 主文档 (544 行)
 ├── README.md                   # 项目说明 (中文)
 ├── README_EN.md                # 项目说明 (英文)
 ├── CHANGELOG.md                # 版本更新日志
@@ -85,13 +85,13 @@ claude
 ├── SECURITY.md                 # 安全政策
 ├── .gitignore                  # Git 忽略规则
 │
-├── references/                 # 参考文档
+├── references/                 # 参考文档 (4 个)
 │   ├── SECURITY-template.md
 │   ├── audit-checklist.md
 │   ├── readme-language-toggle.md
 │   └── readme-js-template.md
 │
-└── templates/                  # 模板文件
+└── templates/                  # 模板文件 (10 个)
     ├── security-workflow.yml   # CI/CD 安全扫描
     ├── gitignore-standard.txt
     ├── LICENSE
@@ -99,7 +99,9 @@ claude
     ├── CONTRIBUTING.md
     ├── CODE_OF_CONDUCT.md
     ├── .env.example
-    └── SECURITY.md
+    ├── SECURITY.md
+    ├── README-beautified.md    # 美化版 README 模板
+    └── README_EN-beautified.md # 美化版 README 模板 (英文)
 ```
 
 ---
@@ -119,10 +121,10 @@ claude
 ## 🔒 安全审计范围
 
 ### 敏感信息检查
-- ✅ 硬编码 API Key
-- ✅ 密码明文
+- ✅ 硬编码 API Key (`apiKey: "sk-xxx"`)
+- ✅ 密码明文 (`password: "xxx"`)
 - ✅ Bearer Token
-- ✅ 私有密钥文件
+- ✅ 私有密钥文件 (*.pem, *.key)
 - ✅ 提交历史中的敏感信息
 
 ### .gitignore 检查
@@ -151,6 +153,7 @@ claude
 8. **历史记录** - 敏感信息一旦提交，需使用 BFG 清理历史
 9. **CI/CD 配置** - 确保工作流语法正确，避免推送失败
 10. **依赖安全** - 定期运行 `npm audit` 和 `pip audit`
+11. **README 美化** - 使用徽章组、表格、Emoji 图标提升可读性
 
 ---
 
@@ -158,7 +161,8 @@ claude
 
 | 版本 | 日期 | 说明 |
 |------|------|------|
-| [v1.0.0](https://github.com/[owner]/[repo]/releases/tag/v1.0.0) | 2026-08-25 | 初始发布 |
+| [v1.1.0](https://github.com/johnadams-bot/hermes-github-security-audit/releases/tag/v1.1.0) | 2026-08-25 | README 美化更新 |
+| [v1.0.0](https://github.com/johnadams-bot/hermes-github-security-audit/releases/tag/v1.0.0) | 2026-08-25 | 初始发布 |
 
 ---
 
@@ -170,7 +174,7 @@ MIT License - See [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-**Made with ❤️ by [Author]**
+**Made with ❤️ by Agnes AI**
 
 ⭐ Star this repo if you find it helpful!
 
