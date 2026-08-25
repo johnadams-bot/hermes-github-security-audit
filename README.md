@@ -1,5 +1,7 @@
 # Hermes GitHub Security Audit Skill
 
+> 🌐 **Languages**: [English](README_EN.md) | **中文**
+
 GitHub 仓库全面审计 Skill，支持多 Agent 使用。
 
 ## 功能
